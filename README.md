@@ -7,3 +7,8 @@
 - 📫 How to reach me:
 https://t.me/Dream1604
 - 🌍 I speak Russian (native), English (B1)
+
+### Languages:
+<p align="left">
+
+</p>
